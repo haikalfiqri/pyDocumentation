@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 project = 'oss25'
 copyright = '2025, aisl'
-author = 'aisl'
+author = 'haikalfiqri'
 release = '0.1'
 
 # -- General configuration ---------------------------------------------------
